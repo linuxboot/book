@@ -41,7 +41,7 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-529b773a.js";
+            window.path_to_searchindex_js = "searchindex-681275e0.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="toc-be9562ae.js"></script>
@@ -357,6 +357,18 @@ megabytes or even gigabytes.</p>
 high-speed buses, because those are commonly not supported by mask ROMs. They
 are, on the other hand, what a bootloader offers to boot from, as well as
 network sources.</p>
+<h2 id="general-vs-single-purpose"><a class="header" href="#general-vs-single-purpose">General vs single purpose</a></h2>
+<p>While different kinds of devices have their constraints, any of them may serve a
+specific purpose, or be more open to end user modification. For example, a
+laptop may be locked down to only allow a vendor’s operating system to run, and
+no custom firmware. Or it may allow for installing any system an end user wants.</p>
+<p>Given the ability to customize the firmware, a server system for general use
+differs significantly from special environments like a hyperscaler data-center,
+where the hardware owner has their own infrastructure to boot from.
+In that case, one would implement LinuxBoot oneself to meet those requirements.</p>
+<p>For a general purpose system, on the other hand, a prebuilt LinuxBoot
+distribution needs to be able to boot many different hypervisors and operating
+systems, such as Xen, VMware ESXi, FreeBSD, Ubuntu, Fedora, RHEL, and openSUSE.</p>
 <h2 id="embedded-devices"><a class="header" href="#embedded-devices">Embedded devices</a></h2>
 <p>Many devices, nowadays known as IoT (Internet of Things), appliances, or
 similar, have a narrow use case. They are meant to perform a specific set of
