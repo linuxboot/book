@@ -51,7 +51,7 @@ build system.
 ### Heads
 
 [Heads](https://github.com/linuxboot/heads) is an open source firmware for
-laptops and servers created by  Trammell Hudson (a.k.a. osreasrch), aimed at
+laptops and servers created by  Trammell Hudson (a.k.a. osresearch), aimed at
 strong platform security. It is currently maintained by Thierry Laurion.
 
 ### Hardware
